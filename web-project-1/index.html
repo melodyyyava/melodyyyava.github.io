@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Pierce the Veil Fan Survey</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+
+    <header>
+      <h1 id="title">Pierce the Veil Fan Survey</h1>
+    </header>
+
+    <main>
+      <p id="description">Share your favorite albums, songs, tour memories, and setlists!</p>
+
+      <div class="img-container">
+        <img src="ptvposter.jpeg" alt="Pierce the Veil world tour poster" class="survey-img" />
+      </div>
+
+      <form id="survey-form">
+
+        <div class="form-group">
+          <label id="name-label" for="name">Name / Fan Account</label>
+          <input id="name" type="text" placeholder="icanthearyou99" required></input>
+        </div>
+
+        <div class="form-group">
+          <label id="email-label" for="email">Email Address</label>
+          <input id="email" type="email" placeholder="kingforaday@ptv.com" required></input>
+        </div>
+
+        <div class="form-group">
+          <label id="age-label" for="Age">Age (must be 14 yrs or older to participate)</label>
+          <input id="age" type="number" placeholder="Age:" min="14" max="125" required></input>
+        </div>
+
+        <div class="form-group">
+          <label id="number-label" for="number">How many times have you seen PTV live? (0-50)</label>
+          <input type="number" id="number" min="0" max="50" placeholder="0">
+        </div>
+
+        <div class="image-container">
+          <img src="pass the nirvana rolling eyes.jpeg" alt="Pierce the Veil rolling eyes" class="survey-img album-img" />
+        </div>
+
+        <div class="form-group">
+          <label for="dropdown">Favorite Album</label>
+          <select id="dropdown">
+            <option value="" disabled selected>Pick an era!</option>
+            <option value="flair">A Flair for the Dramatic (2007)</option>
+            <option value="selfish">Selfish Machines (2010)</option>
+            <option value="collide">Collide with the Sky (2012)</option>
+            <option value="misadventures">Misadventures (2016)</option>
+            <option value="jaws">The Jaws of Life (2023)</option>
+          </select>
+        </div>
+
+        <fieldset class="form-group">
+          <legend>Favorite Band Member</legend>
+          <label>
+            <input type="radio" name="member" value="vic" checked> Vic Fuentes
+          </label>
+          <label>
+            <input type="radio" name="member" value="mike"> Mike Fuentes
+          </label>
+          <label>
+            <input type="radio" name="member" value="tony"> Tony Perry
+          </label>
+          <label>
+            <input type="radio" name="member" value="jaime"> Jaime Preciado
+          </label>
+        </fieldset>
+
+        <div class="image-container">
+          <img src="_ (33).jpeg" alt="Pierce the Veil tour title" class="survey-img poster-img" />
+        </div>
+
+        <fieldset class="form-group">
+          <legend>Which songs could NEVER be skipped in the que (Select all that apply)</legend>
+          <label>
+            <input type="checkbox" name="setlist" value="king"> King for a Day
+          </label>
+          <label>
+            <input type="checkbox" name="setlist" value="circles"> Circles
+          </label>
+          <label>
+            <input type="checkbox" name="setlist" value="bulls"> Bulls in the Bronx
+          </label>
+          <label>
+            <input type="checkbox" name="setlist" value="fake"> So Far So Fake
+          </label>
+          <label>
+            <input type="checkbox" name="setlist" value="hold-on"> Hold On Till May
+          </label>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="comments">Favorite PTV Lyric or Memory:</label>
+          <textarea id="comments" rows="4" placeholder="Darling, you'll be okay..."></textarea>
+        </div>
+        
+        <button type="submit" id="submit">Submit Feedback</button>
+        
+      </form>
+      </main>
+
+      <footer>
+        <p>Created for COSW 20 | Fall 2026</p>
+      </footer>
+  </body>
+</html>

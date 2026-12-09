@@ -1,0 +1,292 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');
+
+:root {
+  --felt-green: #0a4d2e;
+  --felt-dark: #052918;
+  --gold-accent: #f0c420;
+  --card-bg: #ffffff;
+  --text-light: #f8f9fa;
+  --text-dark: #1f2937;
+}
+
+body {
+  background-color: var(--felt-green);
+  background-image: radial-gradient(circle, #0e623b 0%, var(--felt-dark) 100%);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: var(--text-light);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px 20px 20px;
+  background-color: rgba(0, 0, 0, 0.25);
+  border-bottom: 2px solid var(--gold-accent);
+}
+
+header h1 {
+  font-family: 'Cinzel', serif;
+  font-size: 2.8rem;
+  color: var(--gold-accent);
+  margin: 0 0 10px 0;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+header p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  opacity: 0.9;
+}
+
+main {
+  flex: 1;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 30px 20px;
+  box-sizing: border-box;
+}
+
+.educational-section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.intro-card, .info-box {
+  background-color: rgba(5, 41, 24, 0.85);
+  border: 1px solid rgba(240, 196, 32, 0.3);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+
+.intro-card h2 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold-accent);
+  margin-top: 0;
+  font-size: 1.8rem;
+}
+
+.meta-tags {
+  display: flex;
+  gap: 20px;
+  margin: 16px 0;
+  font-size: 0.95rem;
+  background: rgba(0,0,0,0.2);
+  padding: 10px 16px;
+  border-radius: 8px;
+  width: fit-content;
+  flex-wrap: wrap;
+}
+
+.game-image-container {
+  margin-top: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid var(--gold-accent);
+  max-height: 350px;
+  display: flex;
+  justify-content: center;
+  background: #000;
+}
+
+.game-image-container img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  opacity: 0.95;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.info-box h3 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold-accent);
+  margin-top: 0;
+  font-size: 1.25rem;
+  border-bottom: 1px solid rgba(240,196,32,0.2);
+  padding-bottom: 8px;
+}
+
+.info-box ul, .info-box ol {
+  padding-left: 20px;
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+/* Section Container for Card Value Guide */
+.cards-display-section#playing-cards-value-guide {
+  background-color: rgba(5, 41, 24, 0.85);
+  border: 1px solid rgba(240, 196, 32, 0.3);
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.cards-display-section#playing-cards-value-guide h2 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold-accent);
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.ten-ace-group {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 30px;
+  width: 100%;
+}
+
+.ten-value-group, .ace-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 5px;
+}
+
+.value-label {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--gold-accent);
+  letter-spacing: 1px;
+}
+
+#playing-cards.pip-value-group {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  width: 100%;
+}
+
+/* --- FCC Required Playing Cards Flexbox Styles --- */
+#playing-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 10px;
+}
+
+.card {
+  width: 140px;
+  height: 220px;
+  background-color: var(--card-bg);
+  color: var(--text-dark);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  padding: 12px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #e0e0e0;
+  position: relative;
+}
+
+.card .middle {
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  height: 85%;
+  width: 55px;
+  font-size: 18px;
+}
+
+[class^="card-"]:not(.card-ace):not(.card-jack):not(.card-queen):not(.card-king) .middle {
+  gap: 2px;
+}
+
+.card-ace .middle {
+  font-size: 64px;
+  justify-content: center;
+}
+
+.card-jack .middle, .card-queen .middle, .card-king .middle {
+  font-size: 40px;
+  justify-content: center;
+}
+
+.large-court {
+  font-weight: bold;
+  line-height: 1;
+}
+
+.left {
+  align-self: flex-start;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1;
+  z-index: 10;
+}
+
+.right {
+  align-self: flex-end;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1;
+  transform: rotate(180deg);
+  z-index: 10;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 20px;
+}
+
+.row.single {
+  justify-content: center;
+}
+
+.ten-ace-group .card {
+  padding: 12px 6px;
+}
+
+.red {
+  color: #d32f2f;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.4);
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(240, 196, 32, 0.2);
+  margin-top: 40px;
+}

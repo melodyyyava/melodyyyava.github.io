@@ -1,0 +1,21 @@
+* {
+  font-family: "Pinyon Script", cursive;
+}
+h1 {
+  color: black;
+}
+p {
+  font-family: "Playfair Display", Georgia, serif;
+  color: white;
+}
+h2 {
+  color: rgb(255, 167, 123);
+}
+body {
+  text-align: center;
+  background-color: rgb(47, 152, 63);
+}
+img {
+  max-width: 100%;
+  width: 100%;
+}

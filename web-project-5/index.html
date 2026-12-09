@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sugar Comet Candy Co.</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- Section 1: Fixed header and navigation -->
+    <header id="header">
+      <div class="logo">
+        <img id="header-img" src="logo.png" alt="Sugar Comet Candy Co. logo" />
+        <span>Sugar Comet</span>
+      </div>
+      <nav id="nav-bar">
+        <a class="nav-link" href="#products">Candy</a>
+        <a class="nav-link" href="#features">Why Us</a>
+        <a class="nav-link" href="#watch">Watch</a>
+        <a class="nav-link" href="#signup">Sign Up</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Intro -->
+      <section id="intro">
+        <div class="intro-text">
+          <h1>Small-batch candy that's out of this world</h1>
+          <p>
+            At Sugar Comet, every piece of candy is cooked in a copper kettle,
+            pulled by hand, and flavored with real fruit. No shortcuts and no
+            mystery ingredients, just sweets the way they used to be made.
+          </p>
+          <a class="button" href="#products">Shop the candy</a>
+        </div>
+        <!-- image uploaded into CodeSandbox -->
+        <img class="intro-img" src="jarsofcandy.jpg" alt="Four glass jars of colorful sugar-coated candy on a pink shelf" />
+      </section>
+
+      <!-- Section 2: Products -->
+      <section id="products">
+        <h2>Our Best Sellers</h2>
+        <div class="product-list">
+          <article class="product">
+            <img src="strawberrytaffy.webp" alt="Pink strawberry taffy in wax paper wrappers, in and around a glass jar" />
+            <h3>Strawberry Supernova Taffy</h3>
+            <p>
+              Soft, chewy taffy pulled with real strawberry purée and wrapped
+              by hand in wax paper. Each 8 oz bag holds about 30 pieces.
+              <strong>$6.99 per bag &mdash; buy 2, get 1 free!</strong>
+            </p>
+          </article>
+          <article class="product">
+            <img src="greensourlimegummy.webp" alt="A pile of bite-size green lime hard candies with a swirl in the center" />
+            <h3>Sour Lime Meteors</h3>
+            <p>
+              Bite-size pieces of hand-rolled hard candy with a lime swirl in
+              every slice, dusted in sour sugar. They start sour and finish
+              sweet, perfect for movie night.
+              <strong>$5.49 per 6 oz bag.</strong>
+            </p>
+          </article>
+          <article class="product">
+            <img src="purplelolli.webp" alt="Three purple and white swirled grape lollipops" />
+            <h3>Grape Galaxy Lollipops</h3>
+            <p>
+              Swirled purple lollipops with a fizzy candy center that pops when
+              you reach it. Sold in packs of six, great for party favors.
+              <strong>$8.99 per pack &mdash; 15% off this month.</strong>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 3: Features -->
+      <section id="features">
+        <h2>Why Choose Sugar Comet?</h2>
+        <div class="feature-list">
+          <div class="feature">
+            <h3>Real Fruit Flavor</h3>
+            <p>We use real fruit purées and juices instead of fake flavorings.</p>
+          </div>
+          <div class="feature">
+            <h3>Made in Small Batches</h3>
+            <p>Every batch is cooked fresh by hand, so your candy is never stale.</p>
+          </div>
+          <div class="feature">
+            <h3>Peanut-Free Kitchen</h3>
+            <p>Our kitchen is 100% peanut-free and tree-nut-free, so everyone can enjoy it.</p>
+          </div>
+          <div class="feature">
+            <h3>Free Shipping Over $25</h3>
+            <p>Orders over $25 ship free and arrive in 2&ndash;4 business days.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Video -->
+      <section id="watch">
+        <h2>See How Taffy Gets Pulled</h2>
+        <p>
+          Pulling taffy stretches air into the candy, which is what makes it
+          soft and chewy. Watch a taffy pulling machine at work.
+        </p>
+        <iframe
+          id="video"
+          src="https://www.youtube.com/embed/Ftqf5v2omUY"
+          title="Taffy pulling machine video by Savannah's Candy Kitchen"
+          allowfullscreen
+        ></iframe>
+        <p class="video-credit">Video: Savannah's Candy Kitchen on YouTube</p>
+      </section>
+
+      <!-- Section 4: Email sign-up -->
+      <section id="signup">
+        <h2>Join the Sweet List</h2>
+        <p>Sign up for new flavor announcements and 10% off your first order.</p>
+        <form id="form" action="https://www.freecodecamp.org/email-submit">
+          <input id="email" name="email" type="email" placeholder="Enter your email address" required />
+          <input id="submit" type="submit" value="Sign Me Up" />
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>YOUR NAME &middot; COSW 20 &middot; SEMESTER / DATE</p>
+      <p class="ai-note">
+        AI use: to help write the text on this page. 
+      </p>
+    </footer> 
+  </body>
+</html>

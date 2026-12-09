@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UX Design Tools and Patterns Documentation</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <nav id="navbar">
+      <header>UX Tools &amp; Patterns</header>
+      <a class="nav-link" href="#What_is_UX_Design_Tooling"
+        >What is UX Design Tooling</a
+      >
+      <a class="nav-link" href="#The_Double_Diamond_Toolbox"
+        >The Double Diamond Toolbox</a
+      >
+      <a class="nav-link" href="#Research_and_Testing_Tools"
+        >Research and Testing Tools</a
+      >
+      <a class="nav-link" href="#Design_Systems_and_Prototyping"
+        >Design Systems and Prototyping</a
+      >
+      <a class="nav-link" href="#UX_Patterns_for_Developers"
+        >UX Patterns for Developers</a
+      >
+      <a class="nav-link" href="#Accessibility_and_Handoff"
+        >Accessibility and Handoff</a
+      >
+    </nav>
+
+    <header class="page-header">
+      <h1>UX Design Tools and Patterns</h1>
+      <p>
+        A practical guide to the tools designers use and the patterns developers
+        build with.
+      </p>
+    </header>
+
+    <main id="main-doc">
+      <section class="main-section" id="What_is_UX_Design_Tooling">
+        <header>What is UX Design Tooling</header>
+        <p>
+          UX design is the practice of shaping how a product feels to use. Along
+          the way, designers and developers rely on a wide range of software to
+          research users, sketch ideas, build prototypes, and check their work.
+        </p>
+        <p>
+          This page covers two related ideas. Tools are the programs that help
+          you do the work, while patterns are proven, reusable solutions to
+          interface problems that come up again and again, such as how to show a
+          dialog or how to split content across pages.
+        </p>
+        <ul>
+          <li>Tools speed up research, design, and testing</li>
+          <li>Patterns help you decide which interface to build</li>
+          <li>Using both reduces guesswork and rework</li>
+        </ul>
+      </section>
+
+      <section class="main-section" id="The_Double_Diamond_Toolbox">
+        <header>The Double Diamond Toolbox</header>
+        <p>
+          With so many tools available, it helps to sort them by purpose. UX
+          designer István Sebestyén did exactly that in
+          <a href="https://uxdesign.cc/the-great-ux-design-toolbox-fc0f28d7e976"
+            >The Great UX Design Toolbox</a
+          >, an article that gathers roughly 900 tools and arranges them along
+          the Double Diamond process. He presents it as a pool of options to
+          explore, not a ranking of the best ones.
+        </p>
+        <figure>
+          <img
+            src="Double-diamond-design-thinking-framework.png"
+            alt="Double Diamond framework."
+          />
+          <figcaption>
+            The Double Diamond moves from the problem to the solution. Image
+            source:
+            <a
+              href="https://www.innovationtraining.org/design-thinking-double-diamond-framework-training/"
+              >Innovation Training</a
+            >.
+          </figcaption>
+        </figure>
+        <p>
+          The process has four phases, and in real projects you loop back
+          through them many times rather than moving in a straight line.
+        </p>
+        <ul>
+          <li>Discover: gather information through research</li>
+          <li>Define: make sense of the findings and frame the problem</li>
+          <li>Develop: sketch, wireframe, and prototype solutions</li>
+          <li>Deliver: test, refine, and hand the design to developers</li>
+        </ul>
+        <p>
+          Keep in mind that the article dates from 2021, so some tools have
+          changed since then. Google Optimize, for example, has been shut down.
+          Treat any list of tools as a starting point and check what is current.
+        </p>
+      </section>
+
+      <section class="main-section" id="Research_and_Testing_Tools">
+        <header>Research and Testing Tools</header>
+        <p>
+          Good design starts with understanding people. Research tools cover
+          surveys (Typeform, SurveyMonkey), remote usability testing (Maze,
+          UserTesting), session recordings and heatmaps (Hotjar), and tree tests
+          or card sorting (Optimal Workshop).
+        </p>
+        <ul>
+          <li>
+            Qualitative methods such as interviews and usability tests explain
+            why people behave as they do
+          </li>
+          <li>
+            Quantitative methods such as surveys, A/B tests, and analytics show
+            how many people do it
+          </li>
+        </ul>
+        <p>
+          After collecting data, you need a place to organize it. Whiteboard
+          tools like Miro and Mural are popular for affinity diagrams, empathy
+          maps, and user journeys, while Dovetail is built for storing and
+          tagging research notes.
+        </p>
+        <p>
+          A simple rule of thumb: pair a qualitative method with a quantitative
+          one so you learn both what is happening and the reason behind it.
+        </p>
+      </section>
+
+      <section class="main-section" id="Design_Systems_and_Prototyping">
+        <header>Design Systems and Prototyping</header>
+        <p>
+          A design system is a shared collection of components, colors,
+          typography, and guidelines. Well-known public examples include
+          Material Design, IBM Carbon, Shopify Polaris, and Microsoft Fluent.
+        </p>
+        <p>
+          Many systems store their decisions as design tokens, which are named
+          values that designers and developers share. In CSS, tokens map
+          naturally to custom properties:
+        </p>
+        <pre><code>:root {
+  --color-primary: #4f46e5;
+  --space-md: 16px;
+  --radius-card: 8px;
+}</code></pre>
+        <p>
+          Components then reference the tokens instead of hard-coded values:
+        </p>
+        <pre><code>.button {
+  background: var(--color-primary);
+  padding: var(--space-md);
+  border-radius: var(--radius-card);
+}</code></pre>
+        <p>
+          For prototyping, Figma and Sketch cover everything from rough
+          wireframes to clickable high-fidelity screens, and Balsamiq is
+          dedicated to quick low-fidelity layouts.
+        </p>
+      </section>
+
+      <section class="main-section" id="UX_Patterns_for_Developers">
+        <header>UX Patterns for Developers</header>
+        <p>
+          <a href="https://uxpatterns.dev/">UX Patterns for Developers</a> is a
+          free, open-source library with more than 92 patterns across 11
+          categories. It works with any framework, since it focuses on
+          principles rather than a specific technology.
+        </p>
+        <p>
+          Component libraries hand you code to copy. This resource instead
+          explains when to use each pattern, what accessibility requirements
+          apply, and which edge cases to plan for.
+        </p>
+        <ul>
+          <li>
+            Patterns: detailed references such as Modal, Pagination, and
+            Autocomplete
+          </li>
+          <li>
+            Guides: side-by-side comparisons that help you choose between
+            patterns
+          </li>
+          <li>Glossary: short definitions of UX and accessibility terms</li>
+          <li>MCP server: connects the library to AI coding tools</li>
+        </ul>
+        <p>
+          A guide like Modal vs Popover vs Tooltip helps you pick an overlay
+          that fits the level of attention you need from the user. If a modal is
+          the right choice, the native <code>dialog</code> element gives you
+          focus handling for free:
+        </p>
+        <pre><code>&lt;dialog id="settings"&gt;
+  &lt;h2&gt;Settings&lt;/h2&gt;
+  &lt;button id="close"&gt;Close&lt;/button&gt;
+&lt;/dialog&gt;
+
+&lt;script&gt;
+  document.getElementById("settings").showModal();
+&lt;/script&gt;</code></pre>
+      </section>
+
+      <section class="main-section" id="Accessibility_and_Handoff">
+        <header>Accessibility and Handoff</header>
+        <p>
+          Accessibility checkers catch problems before users do. WAVE, axe, and
+          Lighthouse inspect a page automatically, and the Colour Contrast
+          Analyser checks your color pairs. You can run Lighthouse from the
+          command line:
+        </p>
+        <pre><code>npx lighthouse https://example.com --only-categories=accessibility</code></pre>
+        <p>
+          WCAG asks for a contrast ratio of at least <code>4.5:1</code> for
+          normal body text. Dynamic updates, such as a confirmation message,
+          should also be announced to screen readers using a live region:
+        </p>
+        <pre><code>&lt;div aria-live="polite"&gt;Item added to cart&lt;/div&gt;</code></pre>
+        <ul>
+          <li>Give every form input a visible label</li>
+          <li>Make sure everything works with the keyboard alone</li>
+          <li>Never rely on color alone to convey meaning</li>
+        </ul>
+        <p>
+          When a design is ready, handoff tools such as Zeplin, Figma, and
+          Sketch let developers inspect spacing, colors, and fonts, so what gets
+          built matches what was designed.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Created by Melody Dadgar &middot; COSW 20 &middot; Fall 2026</p>
+      <p>
+        Sources: UX Patterns for Developers (uxpatterns.dev) and &ldquo;The
+        Great UX Design Toolbox&rdquo; by István Sebestyén on UX Collective.
+        Double Diamond image courtesy of Innovation Training
+        (innovationtraining.org).
+      </p>
+    </footer>
+  </body>
+</html>

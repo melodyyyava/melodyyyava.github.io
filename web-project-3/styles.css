@@ -1,0 +1,188 @@
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap");
+
+/* Beginner-friendly global settings with a parchment beige background */
+body {
+  font-family: "Open Sans", sans-serif;
+  background-color: #f4ecd0; /* Parchment beige */
+  color: #2c221e;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #1a3a2b; /* Deep Hogwarts Slytherin/Forest green */
+  color: #f3e5ab; /* Magic gold accent */
+  text-align: center;
+  padding: 2.5rem 1rem;
+  border-bottom: 4px solid #c59b27;
+}
+
+.header-subtitle {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #e6ca65;
+  margin-bottom: 0.5rem;
+}
+
+header h1,
+h2 {
+  font-family: "Merriweather", serif;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  letter-spacing: 0.5px;
+}
+
+main {
+  max-width: 950px;
+  width: 90%;
+  margin: 2rem auto;
+  flex: 1;
+}
+
+section {
+  background-color: #fbf6e9; /* Lighter warm paper box background */
+  border: 1px solid #dcd3b8;
+  border-radius: 8px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+  color: #1a3a2b;
+  margin-top: 0;
+  font-size: 1.5rem;
+  border-bottom: 2px solid #dcd3b8;
+  padding-bottom: 0.5rem;
+}
+
+#about-collection ul {
+  padding-left: 1.25rem;
+  line-height: 1.6;
+}
+
+#about-collection p {
+  line-height: 1.6;
+}
+
+.table-description {
+  color: #5a4a42;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+caption {
+  display: none;
+}
+
+th,
+td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #dcd3b8;
+  font-size: 0.95rem;
+}
+
+th {
+  background-color: #1a3a2b;
+  color: #f3e5ab;
+  font-family: "Merriweather", serif;
+  font-weight: 700;
+}
+
+footer {
+  background-color: #1a3a2b;
+  color: #e6ca65;
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.9rem;
+  border-top: 1px solid #c59b27;
+}
+
+/* --- Required freeCodeCamp Rules Preserved Below --- */
+
+span {
+  display: inline-block;
+}
+
+tr[class="read"] {
+  background-image: linear-gradient(to right, #d4edda, #c3e6cb);
+}
+
+tr[class="in-progress"] {
+  background-image: linear-gradient(to right, #fef3c7, #fde68a);
+}
+
+tr[class="to-read"] {
+  background-image: linear-gradient(to right, #e2d9f3, #d2c5e9);
+}
+
+tr[class="to-read"] span[class="status"] {
+  border: 1px solid #7c3aed;
+  background-image: linear-gradient(to bottom, #d2c5e9, #e2d9f3);
+  color: #4c1d95;
+  font-weight: 600;
+}
+
+tr[class="read"] span[class="status"] {
+  border: 1px solid #28a745;
+  background-image: linear-gradient(to bottom, #c3e6cb, #d4edda);
+  color: #155724;
+  font-weight: 600;
+}
+
+tr[class="in-progress"] span[class="status"] {
+  border: 1px solid #d97706;
+  background-image: linear-gradient(to bottom, #fde68a, #fef3c7);
+  color: #78350f;
+  font-weight: 600;
+}
+
+span[class="status"],
+span[class^="rate"] {
+  height: 24px;
+  width: 90px;
+  padding: 2px 4px;
+  text-align: center;
+}
+
+span[class^="rate"] {
+  width: auto;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+span[class^="rate"] > span {
+  border: 1px solid #6c757d;
+  border-radius: 50%;
+  margin: 0 2px;
+  height: 12px;
+  width: 12px;
+  background-color: #e2e3e5;
+}
+
+span[class~="one"] > span:first-child {
+  background-image: linear-gradient(45deg, #ffc107, #ff9800);
+}
+
+span[class~="two"] > span:nth-child(-n + 2) {
+  background-image: linear-gradient(45deg, #ffc107, #ff9800);
+}
+
+span[class~="three"] > span {
+  background-image: linear-gradient(45deg, #ffc107, #ff9800);
+}

@@ -1,0 +1,167 @@
+/* Page Setup */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #2b2b2b; /* Dark grey background */
+  color: #ffffff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Main Title - Bright Yellow */
+#title {
+  color: #ffcc00;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+/* Description Text - Soft Warm Orange */
+#description {
+  color: #ff9933;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Form Box */
+main {
+  width: 100%;
+  max-width: 800px;
+  background-color: #383838; /* Slightly lighter dark grey for contrast */
+  padding: 25px;
+  border-radius: 8px;
+  border: 2px solid #ffcc00; /* Yellow accent border */
+}
+
+/* Spacing Between Each Form Section */
+.form-group {
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 6px;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+/* Input Boxes, Select Dropdown, & Textarea */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  background-color: #1f1f1f;
+  color: #ffffff;
+  border: 1px solid #ff9933; /* Orange border */
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+/* Focus effect when clicking an input */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border: 2px solid #ffcc00; /* Yellow highlight on active input */
+}
+
+/* Radios and Checkboxes Fieldsets */
+fieldset.form-group {
+  border: 1px solid #ff9933;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+legend {
+  color: #ffcc00;
+  font-weight: bold;
+  padding: 0 5px;
+}
+
+fieldset label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+/* Yellow Accent for Radio Buttons & Checkboxes */
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #ffcc00;
+  width: 16px;
+  height: 16px;
+}
+
+/* Orange Submit Button */
+#submit {
+  width: 100%;
+  padding: 12px;
+  background-color: #ff9933; /* Bright Orange */
+  color: #1f1f1f;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#submit:hover {
+  background-color: #ffcc00; /* Turns Yellow on Hover */
+}
+
+footer {
+  margin-top: 30px;
+  text-align: center;
+  color: #aaaaaa;
+  font-size: 0.85rem;
+}
+
+/* Image Container Rules - Centers images neatly within the form */
+.img-container,
+.image-container {
+  text-align: center;
+  margin-bottom: 25px;
+  width: 100%;
+}
+
+/* Base Image Styling - Border tightly hugs the exact image dimensions */
+.survey-img {
+  display: inline-block; /* Wraps the border tight against image pixels */
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  border: 2px solid #ff9933; /* Solid orange border */
+  background-color: transparent;
+  box-sizing: border-box;
+}
+
+/* Top Image Sizing */
+.img-container .survey-img {
+  max-height: 500px;
+}
+
+/* Middle Vertical Image - Fills max container width while hugging the border */
+.survey-img.album-img {
+  width: 87%;
+  height: auto;
+}
+
+/* Lower Image Sizing */
+.survey-img.poster-img {
+  max-height: 400px;
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Paused | Neon Drift</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="screen">
+            <header class="pause-header">
+                <p class="game">Minecraft</p>
+                <h1>Paused</h1>
+            </header>
+            <div class="pause-body">
+                <nav class="menu" aria-label="Pause menu">
+                    <ul>
+                        <li><a href="#resume" aria-current="true">Resume</a></li>
+                        <li><a href="#inventory">Inventory</a></li>
+                        <li><a href="#map">Map</a></li>
+                        <li><a href="#settings">Settings</a></li>
+                        <li><a href="#quit">Quit to title</a></li>
+                    </ul>
+                </nav>
+                <main>
+                    <section id="resume" class="panel">
+                        <h2>Resume</h2>
+                        <p>Lap 3 of 5. You're in 2nd place, 0.8 seconds behind Vex. Your hull is at 62% and you have three nitro canisters left.</p>
+                    </section>
+                    <section id="inventory" class="panel">
+                        <h2>Inventory</h2>
+                        <table class="inventory">
+                            <thead><tr><th scope="col">Item</th><th scope="col">Qty</th><th scope="col">Effect</th></tr></thead>
+                            <tbody>
+                                <tr><td>Nitro canister</td><td>3</td><td>Speed boost for 4 seconds</td></tr>
+                                <tr><td>Shield cell</td><td>1</td><td>Blocks the next hit</td></tr>
+                                <tr><td>Repair kit</td><td>2</td><td>Restores 50% hull</td></tr>
+                                <tr><td>EMP mine</td><td>0</td><td>Stalls the car behind you</td></tr>
+                                <tr><td>Ghost chip</td><td>1</td><td>Drive through walls for 2 seconds</td></tr>
+                            </tbody>
+                        </table>
+                    </section>
+                    <section id="map" class="panel">
+                        <h2>Map</h2>
+                        <ol class="checkpoints">
+                            <li>Harbor Tunnel</li>
+                            <li>Skyline Loop</li>
+                            <li>Old Market</li>
+                            <li>Glass Bridge</li>
+                            <li>Finish line</li>
+                        </ol>
+                        <p>Two checkpoints cleared. Old Market has a shortcut through the fish stalls if you have a ghost chip.</p>
+                    </section>
+                    <section id="settings" class="panel">
+                        <h2>Settings</h2>
+                        <form class="settings">
+                            <div class="toggle"><input type="checkbox" id="music" checked><label for="music">Music</label></div>
+                            <div class="toggle"><input type="checkbox" id="vibration"><label for="vibration">Controller vibration</label></div>
+                            <div class="toggle"><input type="checkbox" id="subtitles" checked><label for="subtitles">Subtitles</label></div>
+                            <div class="toggle"><input type="checkbox" id="hardcore" disabled><label for="hardcore">Hardcore mode (finish the story to unlock)</label></div>
+                            <div class="field">
+                                <label for="tag">Driver tag</label>
+                                <input type="text" id="tag" required minlength="3" maxlength="12" placeholder="3–12 characters">
+                                <p class="hint">Shown above your car in multiplayer.</p>
+                            </div>
+                        </form>
+                    </section>
+                    <section id="quit" class="panel">
+                        <h2>Quit to title?</h2>
+                        <p>Progress on this lap will be lost.</p>
+                        <div class="actions">
+                            <a href="#resume" class="btn">Keep racing</a>
+                            <button type="button" class="btn" disabled>Save and quit (not available mid-race)</button>
+                        </div>
+                    </section>
+                </main>
+            </div>
+            <footer class="pause-footer">
+                <p>Stuck? Read the <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes">controls guide</a>.</p>
+            </footer>
+        </div>
+    </body>
+</html>

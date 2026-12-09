@@ -1,0 +1,325 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap");
+
+/* color scheme */
+:root {
+  --pink: #ff5fa2;
+  --dark-pink: #e0377f;
+  --purple: #6a3fa0;
+  --cream: #fff6fa;
+  --yellow: #ffd84d;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Nunito", sans-serif;
+  background-color: var(--cream);
+  color: var(--purple);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Fredoka", sans-serif;
+  color: var(--purple);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+/* ---------- Header (fixed to top) ---------- */
+#header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  padding: 0 30px;
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--white);
+  border-bottom: 4px solid var(--pink);
+  z-index: 10;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Fredoka", sans-serif;
+  font-size: 1.5rem;
+  color: var(--pink);
+}
+
+#header-img {
+  height: 50px;
+  width: auto;
+}
+
+#nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-link {
+  color: var(--purple);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.nav-link:hover {
+  color: var(--pink);
+}
+
+/* ---------- General sections ---------- */
+main {
+  margin-top: 70px;
+}
+
+section {
+  padding: 60px 30px;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 2.2rem;
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 28px;
+  background-color: var(--pink);
+  color: var(--white);
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.button:hover {
+  background-color: var(--dark-pink);
+}
+
+/* ---------- Intro ---------- */
+#intro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  text-align: left;
+  background-color: var(--yellow);
+}
+
+.intro-text {
+  max-width: 480px;
+}
+
+.intro-text h1 {
+  font-size: 2.8rem;
+  line-height: 1.2;
+  margin-top: 0;
+}
+
+.intro-img {
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 20px;
+  border: 5px solid var(--white);
+}
+
+/* ---------- Products ---------- */
+.product-list {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.product {
+  flex: 1;
+  max-width: 330px;
+  padding: 20px;
+  background-color: var(--white);
+  border: 3px solid var(--pink);
+  border-radius: 20px;
+}
+
+/* responsive product images */
+.product img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.product h3 {
+  margin: 15px 0 10px;
+}
+
+.product p {
+  margin: 0;
+}
+
+.product strong {
+  display: block;
+  margin-top: 10px;
+  color: var(--dark-pink);
+}
+
+/* ---------- Features ---------- */
+#features {
+  background-color: var(--purple);
+}
+
+#features h2 {
+  color: var(--white);
+}
+
+.feature-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.feature {
+  flex: 1 1 220px;
+  max-width: 260px;
+  padding: 20px;
+  background-color: var(--cream);
+  border-top: 6px solid var(--yellow);
+  border-radius: 15px;
+}
+
+.feature h3 {
+  margin-top: 0;
+}
+
+/* ---------- Video ---------- */
+#video {
+  width: 640px;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 5px solid var(--pink);
+  border-radius: 15px;
+}
+
+.video-credit {
+  font-size: 0.85rem;
+}
+
+/* ---------- Sign-up form ---------- */
+#signup {
+  background-color: var(--pink);
+}
+
+#signup h2,
+#signup p {
+  color: var(--white);
+}
+
+#form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+#email {
+  width: 300px;
+  padding: 12px 16px;
+  border: 2px solid var(--white);
+  border-radius: 30px;
+  font-family: "Nunito", sans-serif;
+  font-size: 1rem;
+}
+
+#submit {
+  padding: 12px 24px;
+  background-color: var(--purple);
+  color: var(--white);
+  border: none;
+  border-radius: 30px;
+  font-family: "Fredoka", sans-serif;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#submit:hover {
+  background-color: var(--yellow);
+  color: var(--purple);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  padding: 25px 30px;
+  text-align: center;
+  background-color: var(--purple);
+  color: var(--white);
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+.ai-note {
+  font-size: 0.85rem;
+}
+
+/* ---------- Smaller screens ---------- */
+@media (max-width: 768px) {
+  #header {
+    padding: 0 15px;
+  }
+
+  .logo span {
+    display: none;
+  }
+
+  #nav-bar {
+    gap: 12px;
+  }
+
+  .nav-link {
+    font-size: 0.9rem;
+  }
+
+  #intro {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .intro-text h1 {
+    font-size: 2rem;
+  }
+
+  .product-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .product {
+    width: 100%;
+  }
+
+  #form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #email {
+    width: 100%;
+  }
+}

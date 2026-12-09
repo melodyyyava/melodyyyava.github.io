@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blackjack Guide & Playing Cards</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <h1>Blackjack 21: Casino Classic</h1>
+    <p>Master the math, beat the dealer, and learn how to play with our interactive card guide.</p>
+  </header>
+
+  <main>
+    <section class="educational-section">
+      <div class="intro-card">
+        <h2>Learn to Play Blackjack</h2>
+        <p>Blackjack is a fast, social casino classic where players compete only against the dealer, not each other. The goal is simple: build a hand closer to 21 than the dealer without busting. With quick decisions, flexible Aces, and a mix of luck and strategy, it’s one of the easiest card games to learn—and one of the most replayable.</p>
+        
+        <div class="meta-tags">
+          <span><strong>Game Type:</strong> Casino</span>
+          <span><strong>Age:</strong> 18+</span>
+          <span><strong>Players:</strong> 2, 3, 4, 5+</span>
+        </div>
+
+        <div class="game-image-container">
+          <img src="blackjacktable.jpg" alt="Blackjack table layout and strategy guide">
+        </div>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-box">
+          <h3>The Pack & Object</h3>
+          <ul>
+            <li><strong>The Pack:</strong> 52 cards, no jokers. Multiple decks are often shuffled together in a dealing shoe.</li>
+            <li><strong>Object of the Game:</strong> To beat the dealer by getting as close to 21 as possible without going over.</li>
+          </ul>
+        </div>
+
+        <div class="info-box">
+          <h3>Card Values & Scoring</h3>
+          <ul>
+            <li><strong>Face Cards (J, Q, K):</strong> Worth 10 points.</li>
+            <li><strong>Aces:</strong> Worth 1 or 11 points flexibly.</li>
+            <li><strong>Number Cards:</strong> Worth their pip value.</li>
+          </ul>
+        </div>
+
+        <div class="info-box">
+          <h3>How to Play (Steps)</h3>
+          <ol>
+            <li><strong>Setup:</strong> Place an initial bet. Players receive two cards face-up; the dealer gets one face-up and one face-down ("hole" card).</li>
+            <li><strong>Players Turn:</strong> Choose to <em>Hit</em> (take a card), <em>Stand</em> (hold total), <em>Double Down</em> (double bet for 1 card), or <em>Split</em> pairs.</li>
+            <li><strong>Dealer's Turn:</strong> Dealer reveals hole card and must hit until reaching 17 or higher.</li>
+          </ol>
+        </div>
+
+        <div class="info-box">
+          <h3>Payouts & Strategy</h3>
+          <ul>
+            <li><strong>Payouts:</strong> Standard win pays 1:1; Blackjack pays 3:2; Push (tie) returns your stake.</li>
+            <li><strong>Strategy Tip:</strong> Stand on 12-16 when the dealer shows 2-6 because the dealer is statistically more likely to bust. Never split 10s!</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Card Values Section -->
+    <section class="cards-display-section" id="playing-cards-value-guide">
+      <h2>Card Values</h2>
+
+      <!-- Group 1: 10-point group (JQK10) and Ace -->
+      <div class="ten-ace-group">
+        <!-- 10-Value Cards with label -->
+        <div class="ten-value-group">
+          <div class="card-group">
+            <div class="card card-jack">
+              <div class="left"><span class="value">J</span><span class="suit">&clubs;</span></div>
+              <div class="middle">
+                <span class="large-court">J</span>
+              </div>
+              <div class="right"><span class="value">J</span><span class="suit">&clubs;</span></div>
+            </div>
+            <div class="card card-queen">
+              <div class="left"><span class="value">Q</span><span class="suit red">&hearts;</span></div>
+              <div class="middle">
+                <span class="large-court red">Q</span>
+              </div>
+              <div class="right"><span class="value">Q</span><span class="suit red">&hearts;</span></div>
+            </div>
+            <div class="card card-king">
+              <div class="left"><span class="value">K</span><span class="suit">&clubs;</span></div>
+              <div class="middle">
+                <span class="large-court">K</span>
+              </div>
+              <div class="right"><span class="value">K</span><span class="suit">&clubs;</span></div>
+            </div>
+            <div class="card card-10">
+              <div class="left"><span class="value">10</span><span class="suit">&spades;</span></div>
+              <div class="middle">
+                <div class="row"><span>&spades;</span><span>&spades;</span></div>
+                <div class="row single"><span>&spades;</span></div>
+                <div class="row"><span>&spades;</span><span>&spades;</span></div>
+                <div class="row single"><span>&spades;</span></div>
+                <div class="row"><span>&spades;</span><span>&spades;</span></div>
+                <div class="row"><span>&spades;</span><span>&spades;</span></div>
+              </div>
+              <div class="right"><span class="value">10</span><span class="suit">&spades;</span></div>
+            </div>
+          </div>
+          <span class="value-label">= 10</span>
+        </div>
+
+        <!-- Single Ace with label -->
+        <div class="ace-group">
+          <div class="card card-ace">
+            <div class="left"><span class="value">A</span><span class="suit red">&diams;</span></div>
+            <div class="middle">
+              <span class="large-symbol red">&diams;</span>
+            </div>
+            <div class="right"><span class="value">A</span><span class="suit red">&diams;</span></div>
+          </div>
+          <span class="value-label">= 1 or 11</span>
+        </div>
+      </div>
+
+      <!-- Group 2: Pip Value group (2 through 9) -->
+      <div id="playing-cards" class="pip-value-group">
+        <div class="card card-2">
+          <div class="left"><span class="value">2</span><span class="suit red">&diams;</span></div>
+          <div class="middle">
+            <div class="row single"><span class="red">&diams;</span></div>
+            <div class="row single"><span class="red">&diams;</span></div>
+          </div>
+          <div class="right"><span class="value">2</span><span class="suit red">&diams;</span></div>
+        </div>
+        <div class="card card-3">
+          <div class="left"><span class="value">3</span><span class="suit">&clubs;</span></div>
+          <div class="middle">
+            <div class="row single"><span>&clubs;</span></div>
+            <div class="row single"><span>&clubs;</span></div>
+            <div class="row single"><span>&clubs;</span></div>
+          </div>
+          <div class="right"><span class="value">3</span><span class="suit">&clubs;</span></div>
+        </div>
+        <div class="card card-4">
+          <div class="left"><span class="value">4</span><span class="suit red">&diams;</span></div>
+          <div class="middle">
+            <div class="row"><span class="red">&diams;</span><span class="red">&diams;</span></div>
+            <div class="row"><span class="red">&diams;</span><span class="red">&diams;</span></div>
+          </div>
+          <div class="right"><span class="value">4</span><span class="suit red">&diams;</span></div>
+        </div>
+        <div class="card card-5">
+          <div class="left"><span class="value">5</span><span class="suit red">&hearts;</span></div>
+          <div class="middle">
+            <div class="row"><span class="red">&hearts;</span><span class="red">&hearts;</span></div>
+            <div class="row single"><span class="red">&hearts;</span></div>
+            <div class="row"><span class="red">&hearts;</span><span class="red">&hearts;</span></div>
+          </div>
+          <div class="right"><span class="value">5</span><span class="suit red">&hearts;</span></div>
+        </div>
+        <div class="card card-6">
+          <div class="left"><span class="value">6</span><span class="suit red">&diams;</span></div>
+          <div class="middle">
+            <div class="row"><span class="red">&diams;</span><span class="red">&diams;</span></div>
+            <div class="row"><span class="red">&diams;</span><span class="red">&diams;</span></div>
+            <div class="row"><span class="red">&diams;</span><span class="red">&diams;</span></div>
+          </div>
+          <div class="right"><span class="value">6</span><span class="suit red">&diams;</span></div>
+        </div>
+        <div class="card card-7">
+          <div class="left"><span class="value">7</span><span class="suit">&spades;</span></div>
+          <div class="middle">
+            <div class="row"><span>&spades;</span><span>&spades;</span></div>
+            <div class="row single"><span>&spades;</span></div>
+            <div class="row"><span>&spades;</span><span>&spades;</span></div>
+            <div class="row"><span>&spades;</span><span>&spades;</span></div>
+          </div>
+          <div class="right"><span class="value">7</span><span class="suit">&spades;</span></div>
+        </div>
+        <div class="card card-8">
+          <div class="left"><span class="value">8</span><span class="suit red">&hearts;</span></div>
+          <div class="middle">
+            <div class="row"><span class="red">&hearts;</span><span class="red">&hearts;</span></div>
+            <div class="row"><span class="red">&hearts;</span><span class="red">&hearts;</span></div>
+            <div class="row"><span class="red">&hearts;</span><span class="red">&hearts;</span></div>
+            <div class="row"><span class="red">&hearts;</span><span class="red">&hearts;</span></div>
+          </div>
+          <div class="right"><span class="value">8</span><span class="suit red">&hearts;</span></div>
+        </div>
+        <div class="card card-9">
+          <div class="left"><span class="value">9</span><span class="suit red">&diams;</span></div>
+          <div class="middle">
+            <div class="row"><span class="red">&diams;</span><span class="red">&diams;</span></div>
+            <div class="row"><span class="red">&diams;</span><span class="red">&diams;</span></div>
+            <div class="row single"><span class="red">&diams;</span></div>
+            <div class="row"><span class="red">&diams;</span><span class="red">&diams;</span></div>
+            <div class="row"><span class="red">&diams;</span><span class="red">&diams;</span></div>
+          </div>
+          <div class="right"><span class="value">9</span><span class="suit red">&diams;</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created by Melody Dadgar | COSW 20 | Fall 2026 Semester</p>
+  </footer>
+</body>
+
+</html>

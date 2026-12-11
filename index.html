@@ -1,48 +1,135 @@
 <!DOCTYPE html>
-
 <html lang="en">
 
-    <head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melody Dadgar | Web Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
 
-        <meta charset="UTF-8">
+<body>
 
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-        <title>Your Name | Web Portfolio</title>
-
-    </head>
-
-    <body>
-
-        <header>
-            <h1>Your Name Here</h1>
-
+    <header>
+        <div class="header-inner">
+            <h1>Melody Dadgar</h1>
             <p>COSW 20 Web Development Portfolio</p>
-        </header>
-        <main>
-        <h2>Website Projects</h2>
-            <ul>
+        </div>
+    </header>
 
-                <li><a href="web-project-1/index.html" target="_blank">Web Project 1: Title</a> - In this project I learned how to .... </li>
-
-                <li><a href="web-project-2/index.html" target="_blank">Web Project 2: Title</a>- In this project I learned how to .... </li>
-                <li><a href="web-project-3/index.html" target="_blank">Web Project 3: Title</a>- In this project I learned how to .... </li>
-                <li><a href="web-project-4/index.html" target="_blank">Web Project 4: Title</a>- In this project I learned how to .... </li>
-                <li><a href="web-project-5/index.html" target="_blank">Web Project 5: Title</a>- In this project I learned how to .... </li>
+    <main>
+        <section class="portfolio-section">
+            <h2>Website Projects</h2>
+            <ul class="card-list">
+                <li>
+                    <a class="thumb-link" href="web-project-1/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="thumbnails/web-project-1.jpg" alt="Screenshot of Web Project 1: Title" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <a href="web-project-1/index.html" target="_blank" rel="noopener">Web Project 1: Title</a>
+                        <p>I learned how to design an accessible, user-friendly survey form by grouping related fields with fieldsets, labeling every input, and choosing the right controls (dropdowns, radio buttons, checkboxes) to reduce user effort and errors.</p>
+                    </div>
+                </li>
+                <li>
+                    <a class="thumb-link" href="web-project-2/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="thumbnails/web-project-2.jpg" alt="Screenshot of Web Project 2: Title" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <a href="web-project-2/index.html" target="_blank" rel="noopener">Web Project 2: Title</a>
+                        <p>I learned how to structure long-form content with a clear information hierarchy, using headings, lists, and card layouts to make a complex set of rules scannable and easy to learn.</p>
+                    </div>
+                </li>
+                <li>
+                    <a class="thumb-link" href="web-project-3/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="thumbnails/web-project-3.jpg" alt="Screenshot of Web Project 3: Title" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <a href="web-project-3/index.html" target="_blank" rel="noopener">Web Project 3: Title</a>
+                        <p>I learned how to present structured data in an accessible HTML table with a caption and header cells, so readers can scan each book's status and rating at a glance.</p>
+                    </div>
+                </li>
+                <li>
+                    <a class="thumb-link" href="web-project-4/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="thumbnails/web-project-4.jpg" alt="Screenshot of Web Project 4: Title" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <a href="web-project-4/index.html" target="_blank" rel="noopener">Web Project 4: Title</a>
+                        <p>I learned how to build a documentation site with fixed side navigation, in-page anchor links, and semantic sections that help users orient themselves and find information quickly.</p>
+                    </div>
+                </li>
+                <li>
+                    <a class="thumb-link" href="web-project-5/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="thumbnails/web-project-5.jpg" alt="Screenshot of Web Project 5: Title" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <a href="web-project-5/index.html" target="_blank" rel="noopener">Web Project 5: Title</a>
+                        <p>I learned how to design a persuasive landing page with a clear call to action, a visual hierarchy that guides users from hero to products to sign-up, and a responsive layout that adapts to different screen sizes.</p>
+                    </div>
+                </li>
             </ul>
-        <h2>Labs</h2>
-              <ul>
-    
-                  <li><a href="lab-1/index.html" target="_blank">Lab 1: Title</a> - In this project I learned how to .... </li>
-    
-                  <li><a href="lab-2/index.html" target="_blank">Lab 2: Title</a>- In this project I learned how to .... </li>
-                  <li><a href="lab-3/index.html" target="_blank">Lab 3: Title</a>- In this project I learned how to .... </li>
-                  <li><a href="lab-4/index.html" target="_blank">Lab 4: Title</a>- In this project I learned how to .... </li>
-                  <li><a href="lab-5/index.html" target="_blank">Lab 5: Title</a>- In this project I learned how to .... </li>
-                  <li><a href="lab-6/index.html" target="_blank">Lab 6: Title</a>- In this project I learned how to .... </li>
+        </section>
 
-              </ul>
-        </main>
-    </body>
+        <section class="portfolio-section">
+            <h2>Labs</h2>
+            <ul class="card-list">
+                <li>
+                    <a class="thumb-link" href="lab-1/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="thumbnails/lab-1.jpg" alt="Screenshot of Lab 1: Title" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <a href="lab-1/index.html" target="_blank" rel="noopener">Lab 1: Title</a>
+                        <p>I learned how to structure a basic page with semantic headings, an image, and a link, then use typography and color to establish a clear visual hierarchy.</p>
+                    </div>
+                </li>
+                <li>
+                    <a class="thumb-link" href="lab-2/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="thumbnails/lab-2.jpg" alt="Screenshot of Lab 2: Title" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <a href="lab-2/index.html" target="_blank" rel="noopener">Lab 2: Title</a>
+                        <p>I learned how to use Flexbox to build a navigation bar and a card-based menu layout that stays aligned, consistent, and easy to scan.</p>
+                    </div>
+                </li>
+                <li>
+                    <a class="thumb-link" href="lab-3/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="thumbnails/lab-3.jpg" alt="Screenshot of Lab 3: Title" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <a href="lab-3/index.html" target="_blank" rel="noopener">Lab 3: Title</a>
+                        <p>I learned how to use Flexbox to recreate a streaming-service interface with a hero banner, content rows, and navigation, applying visual hierarchy and consistent spacing so users can browse quickly.</p>
+                    </div>
+                </li>
+                <li>
+                    <a class="thumb-link" href="lab-4/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="thumbnails/lab-4.jpg" alt="Screenshot of Lab 4: Title" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <a href="lab-4/index.html" target="_blank" rel="noopener">Lab 4: Title</a>
+                        <p>I learned how to use media queries and responsive design to adapt a themed event page across screen sizes while keeping navigation and calls to action easy to find.</p>
+                    </div>
+                </li>
+                <li>
+                    <a class="thumb-link" href="lab-5/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="thumbnails/lab-5.jpg" alt="Screenshot of Lab 5: Title" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <a href="lab-5/index.html" target="_blank" rel="noopener">Lab 5: Title</a>
+                        <p>I learned how to use CSS pseudo-classes such as :hover, :focus, and :target to create interactive menu states that give users clear visual feedback.</p>
+                    </div>
+                </li>
+                <li>
+                    <a class="thumb-link" href="lab-6/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="thumbnails/lab-6.jpg" alt="Screenshot of Lab 6: Title" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <a href="lab-6/index.html" target="_blank" rel="noopener">Lab 6: Title</a>
+                        <p>I learned how to use CSS Grid to build a bento-box layout that groups related content into modular cards, creating a clear visual hierarchy that responds to different screen sizes.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+</body>
 
 </html>

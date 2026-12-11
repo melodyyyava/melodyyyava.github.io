@@ -1,1 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --deep-purple: #3A234C;
+    --grey-blue: #4A5568;
+    --lavender: #DCD6F7;
+    --page-bg: #F6F3FB;
+    --butter: #FFF3C4;
+    --butter-deep: #FFE27D;
+    --butter-ink: #5A4600;
+    --plum: #2E1B40;
+    --text-dark: #2D2438;
+    --text-muted: #5E5670;
+    --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+    --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --soft-shadow: 0 2px 4px rgba(46, 27, 64, 0.05), 0 12px 32px rgba(46, 27, 64, 0.10);
+    --soft-shadow-hover: 0 4px 8px rgba(46, 27, 64, 0.08), 0 20px 44px rgba(46, 27, 64, 0.16);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--page-bg);
+    color: var(--text-dark);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, var(--deep-purple) 0%, var(--grey-blue) 100%);
+    border-bottom: 5px solid var(--butter-deep);
+    color: #FFFFFF;
+    padding: 4.5rem 0 4rem;
+}
+
+.header-inner {
+    width: 84%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+header h1 {
+    font-family: var(--font-display);
+    font-size: 3.4rem;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    text-decoration: underline;
+    text-decoration-color: var(--butter-deep);
+    text-decoration-thickness: 0.09em;
+    text-underline-offset: 0.14em;
+    text-decoration-skip-ink: none;
+}
+
+header p {
+    display: inline-block;
+    margin-top: 1.4rem;
+    background: var(--butter-deep);
+    color: var(--plum);
+    padding: 0.35rem 1.1rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+/* Main content */
+main {
+    width: 84%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 4rem 0 5rem;
+}
+
+.portfolio-section + .portfolio-section {
+    margin-top: 4rem;
+}
+
+h2 {
+    font-family: var(--font-display);
+    font-size: 2.3rem;
+    color: var(--plum);
+    letter-spacing: -0.01em;
+    margin-bottom: 1.8rem;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 64px;
+    height: 6px;
+    border-radius: 6px;
+    background: var(--butter-deep);
+    margin-top: 0.5rem;
+}
+
+/* Cards */
+.card-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.card-list li {
+    background: #FFFFFF;
+    border: 1px solid #E6E0F5;
+    border-top: 5px solid var(--butter-deep);
+    border-radius: 18px;
+    padding: 0;
+    overflow: hidden;
+    box-shadow: var(--soft-shadow);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-list li:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--soft-shadow-hover);
+}
+
+.thumb-link {
+    display: block;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: var(--lavender);
+    border-bottom: 1px solid #E6E0F5;
+}
+
+.thumb-link img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    transition: transform 0.4s ease;
+}
+
+.card-list li:hover .thumb-link img {
+    transform: scale(1.04);
+}
+
+.card-body {
+    padding: 1.3rem 1.6rem 1.5rem;
+}
+
+.card-body a {
+    display: inline-block;
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--plum);
+    text-decoration: none;
+    margin-bottom: 0.6rem;
+    background-image: linear-gradient(var(--butter-deep), var(--butter-deep));
+    background-repeat: no-repeat;
+    background-position: 0 92%;
+    background-size: 0% 0.4em;
+    transition: background-size 0.25s ease;
+}
+
+.card-body a:hover {
+    background-size: 100% 0.4em;
+}
+
+.card-list p {
+    color: var(--text-muted);
+    font-size: 0.97rem;
+}
+
+a:focus-visible {
+    outline: 3px solid var(--butter-deep);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 3rem 0 2.6rem;
+    }
+
+    .header-inner,
+    main {
+        width: 88%;
+    }
+
+    header h1 {
+        font-size: 2.3rem;
+    }
+
+    main {
+        padding: 2.8rem 0 3.5rem;
+    }
+
+    h2 {
+        font-size: 1.9rem;
+    }
+
+    .card-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
 
